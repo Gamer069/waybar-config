@@ -1,0 +1,35 @@
+{
+	"layer": "top",
+	"position": "top",
+	"modules-left": ["hyprland/workspaces", "custom/windows_widget"],
+	"modules-center": ["clock"],
+	"modules-right": ["custom/recorder", "temperature", "pulseaudio", "battery", "network", "tray"],
+	"custom/windows_widget": {
+		"return-type": "json",
+		"exec": "/home/illia/.bin/waybar-groupie"
+	},
+	"clock": {
+		"format": "{:%H:%M:%S}",
+        "interval": 1
+	},
+	"custom/recorder": {
+		"exec": "pgrep -x wf-recorder > /dev/null && echo '● REC' || echo ''",
+		"interval": 1,
+		"format": "{}",
+		"on-click": "pkill -SIGINT wf-recorder",
+		"tooltip": false
+	},
+	"pulseaudio": {
+		"format": "{volume}%",
+		"on-click": "pavucontrol"
+	},
+	"tray": {
+		"icon-size": 30
+	},
+	"temperature": {
+		"hwmon-path": "/sys/class/hwmon/hwmon1/temp1_input",
+		"critical-threshold": 75,
+		"format": "{temperatureC}°C"
+	},
+	"reload_style_on_change": true
+}

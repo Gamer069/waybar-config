@@ -1,0 +1,92 @@
+/* Base styling */
+* {
+	font-family: "3270 Nerd Font Mono", monospace;
+	color: #cdd6f4;
+	font-size: 12pt;
+}
+
+window#waybar {
+	background-color: #181825;
+	border-bottom: 1px solid #cdd6f4;
+	padding: 4px 8px;
+}
+
+/* Buttons */
+button {
+	border: 2px solid white;
+	border-radius: 10px;
+	background: transparent;
+	padding: 4px 10px;
+}
+
+button:hover {
+	background-color: #3b5edb; /* a nicer blue */
+	border-color: #a3bffa;
+}
+
+
+#custom-recorder {
+	border: 2px solid white;
+	border-radius: 10px;
+	background: transparent;
+	padding: 4px 10px;
+	margin-right: 10px;
+	font-family: "3270 Nerd Font Mono", monospace;
+	color: #ff0000;
+	font-size: 12pt;
+}
+
+#custom-recorder:hover {
+	border-color: #a3bffa;
+	background-color: #2a2d46;
+}
+
+#temperature {
+	border: 2px solid white;
+	border-radius: 10px;
+	background: transparent;
+	padding: 4px 10px;
+	margin-right: 10px;
+	font-family: "3270 Nerd Font Mono", monospace;
+	color: #cdd6f4;
+	font-size: 12pt;
+}
+
+/* Specific elements */
+#clock {
+	font-size: 16pt;
+	font-weight: 600;
+}
+
+#pulseaudio,
+#network {
+	border: 2px solid white;
+	border-radius: 10px;
+	padding: 2px 8px;
+	font-size: 16pt;
+	margin-right: 10px;
+}
+
+#pulseaudio:hover,
+#network:hover {
+	border-color: #a3bffa;
+	background-color: #2a2d46;
+}
+
+/* Popup menu */
+.popup menu {
+	background-color: #181825;
+	border-radius: 6px;
+	padding: 6px 0;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.popup menuitem:hover {
+	background-color: #313244;
+	transition: background-color 0.2s ease;
+	border-radius: 4px;
+}
+
+#windows_widget {
+	background: red;
+}
